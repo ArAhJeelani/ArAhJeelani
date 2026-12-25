@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ArAhJeelani/ArAhJeelani/blob/main/mountains.webp?raw=true" alt="Black and white mountain range" width="100%">
-</p>
+ 
 <p align="center"><em>To strive is to sacrifice.</em></p>
 <p align="center"><a href="https://arsalanjeelani.vercel.app/"><strong>Portfolio ↗</strong></a></p>
 
